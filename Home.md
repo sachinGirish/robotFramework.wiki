@@ -6,6 +6,8 @@ Requirement and Prerequisite jars
 
 2. Prerequisite jars 
 
+pip install jarName --ver    (use higher version )        
+
 apipkg==1.4
 Appium-Python-Client==0.20
 backports.ssl-match-hostname==3.4.0.2
