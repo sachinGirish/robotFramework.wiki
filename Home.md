@@ -1,6 +1,6 @@
 Welcome to the Robot-Framework wiki!
 
-Requirement and Prerequisite jars 
+**Requirement and Prerequisite jars **
 
 1. [Installation-Instructions](https://github.com/robotframework/RIDE/wiki/Installation-Instructions)
 
@@ -69,3 +69,8 @@ xlrd==0.9.4
 xlutils==1.7.1
 xlwt==1.0.0
 yolk==0.4.3
+
+
+3. Paste chromedriver.exe in Scripts folder for compatibility test
+C:\Python27\Scripts 
+
